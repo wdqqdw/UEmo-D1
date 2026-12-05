@@ -187,3 +187,19 @@ Each directory contains incremental predictions (`predictions.jsonl`), aggregate
 Each prediction includes `id`, `source`, `source_id`, `subtask` when present, `modality`, `choices`, `gt_answer`, `prediction_letter`, `prediction`, `correct`, `option_logits`, `probabilities`, `temperature`, and `seconds`. Logits and probabilities align with `choices`. An error is saved to `errors.jsonl` and stops the run instead of silently dropping a sample.
 
 Metrics include accuracy, macro/weighted F1, ECE10, and multiclass Brier score. Values use the 0–1 scale. `mean_over_settings` gives each setting equal weight; `overall_sample_weighted` pools all samples. A setting is identified by source, subtask, and target modality, so CREMA-D audio-only and audiovisual results remain separate.
+
+## 📚 Citation
+
+If you find UEmo-D1 or UEmo-Data useful in your research, please consider citing our [paper](https://arxiv.org/abs/2611.24481):
+
+```bibtex
+@misc{wu2026uemod1,
+  title         = {{UEmo-D1}: An Efficient and Calibrated Decision Model for Unified Multimodal Emotion Recognition},
+  author        = {Daiqing Wu and Junqiao Wang and Chengyang Fang and Runhao Zeng and Fei Ma and Sicheng Zhao},
+  year          = {2026},
+  eprint        = {2611.24481},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.MM},
+  url           = {https://arxiv.org/abs/2611.24481}
+}
+```
